@@ -1,4 +1,4 @@
-TCP Connect Test Results - 2026-12-26 05:28:36
+TCP Connect Test Results - 2026-12-27 05:16:18
 ==================================================
 Node: vless://92e8d9dc-8e3b-4f81-a278-d18c6bf1b962@147.90.14.132:443?encryption=none&security=tls&sni=app-base-njw3ky.pages.dev&fp=chrome&alpn=http%2F1.1&type=ws&host=app-base-njw3ky.pages.dev&path=%2Fws%3Fip%3D147.90.14.132%3A443#%E7%94%B5%E6%8A%A5%E7%BE%A4%EF%BC%9At.me%2Fvvkj11
 Host: 147.90.14.132, Port: 443, Status: OK
